@@ -1,0 +1,28 @@
+
+import time
+import random
+
+colors = [
+    "\033[91m",  # Red
+    "\033[92m",  # Green
+    "\033[93m",  # Yellow
+    "\033[94m",  # Blue
+    "\033[95m",  # Purple
+    "\033[96m"   # Cyan
+]
+
+reset = "\033[0m"
+
+print("\n")
+print("🎆" * 15)
+
+message = "✨ HAPPY NEW YEAR 2027! ✨"
+
+for letter in message:
+    color = random.choice(colors)
+    print(color + letter + reset, end="", flush=True)
+    time.sleep(0.1)
+
+print("\n")
+print("🎉 Wishing you joy, success and happiness! 🎉")
+print("🎆" * 15)
